@@ -81,5 +81,5 @@ An intense 3 month software development course that grounded me in the fundament
 
 I am a keen visual artist who uses an eclectic range of media including drawing, painting and print. I take regular classes at The Art Academy London and took a residency at Karuizawa Mokuhanga School.
 
-I am a avid hackathon participant most recently taking part in XR Hack 2024 and XRCC 2026.
+I am an avid hackathon participant most recently taking part in XR Hack 2024 and XRCC 2026.
 
