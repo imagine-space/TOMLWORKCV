@@ -7,6 +7,22 @@ I am a full-stack software engineer with a diverse range of technological intere
 
 ## Work Experience
 
+### Moot (June. 2026 - Present)
+
+Chief Technical Officer and Lead Entrepreneur
+
+Moot Scan is a 3D digital twin solution for event spaces using advanced spatial computing and generative AI. The digital twins are constructed by scanning spaces on a smartphone and are available across all devices on the web. Through Moot Scan, I was awarded a place on the School of Computing Incubation scheme at Goldsmiths, University of London, which supports and guides early-stage technology businesses.
+
+#### Projects
+
+- I built an iOS-based 3D scanning application converting an interior space into an idealised modular structure.
+- I built a cloud-based pipeline with an integration with the generative AI API Tripo to generate components of the space.
+- I built a web-based viewer application to view and edit generated spaces.
+
+#### Tech Stack
+
+- C#, Unity, Python, Flask, Google CloudRun, Docker, Google Cloud Storage, Unity Cloud, TripoAI
+
 ### Seedrs x Republic (Oct. 2021 - June 2023, Nov. 2024 - June 2025)
 
 Software Engineer
@@ -79,7 +95,7 @@ An intense 3 month software development course that grounded me in the fundament
 
 ## Hobbies
 
-I am a keen visual artist who uses an eclectic range of media including drawing, painting and print. I take regular classes at The Art Academy London and took a residency at Karuizawa Mokuhanga School.
+I am a keen visual artist who uses an eclectic range of media including drawing, painting and print. I take regular classes at The Art Academy London and took a residency at Karuizawa Mokuhanga School. I was shortlisted for the Royal Society of Portrait Painters drawing exhibition in 2025.
 
 I am an avid hackathon participant most recently taking part in XR Hack 2024 and XRCC 2026.
 
