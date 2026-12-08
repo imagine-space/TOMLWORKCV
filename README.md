@@ -71,7 +71,7 @@ Homeflow is a property tech company where I worked as a backend engineer in Ruby
 
 I developed a range of cutting-edge projects spanning mixed reality, machine learning, and computer graphics. My final project used interactive machine learning to detect a language of user body gestures.
 
-- Unity, C#, Unreal, C++, Python, TensorFlow
+- Unity, C#, Unreal, C++, Python, TensorFlow, Javascript, Java, Ml5.js, P5.js, Processing  
 
 &nbsp;
 
