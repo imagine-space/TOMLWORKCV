@@ -89,8 +89,6 @@ An intense 3 month software development course that grounded me in the fundament
 
  In my final project I collaborated with researchers at the Diamond Light Source accelerator. I researched how to optimise the performance of evolutionary algorithms for deducing the optimal path of a beamline. I completed modules in a broad range of topics including Astrophysics, Theoretical Physics, Complexity, Advanced Physics Algorithms and Statistical Analysis for Experimental Physics.
 
-<div style="page-break-after: always;"></div>
-
 ## Social Good
 
 - I volunteered at the Science Museum where I taught children to code through CoderDojo.
