@@ -23,6 +23,8 @@ Moot Scan is a 3D digital twin solution for event spaces using advanced spatial 
 
 - C#, Unity, Python, Flask, Google CloudRun, Docker, Google Cloud Storage, Unity Cloud, TripoAI
 
+<div style="page-break-after: always;"></div>
+
 ### Seedrs x Republic (Oct. 2021 - June 2023, Nov. 2024 - June 2025)
 
 Software Engineer
@@ -86,6 +88,8 @@ An intense 3 month software development course that grounded me in the fundament
 - Academic Scholar
 
  In my final project I collaborated with researchers at the Diamond Light Source accelerator. I researched how to optimise the performance of evolutionary algorithms for deducing the optimal path of a beamline. I completed modules in a broad range of topics including Astrophysics, Theoretical Physics, Complexity, Advanced Physics Algorithms and Statistical Analysis for Experimental Physics.
+
+<div style="page-break-after: always;"></div>
 
 ## Social Good
 
